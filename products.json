@@ -97,5 +97,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:11:35.7451358Z"
+  },
+  {
+    "id": "a0603eb4da2444ed87ff7ae1e8e3dc1a",
+    "name": "Psyduck Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "psyduck_pokemon_20261222231201235.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:12:01.2095725Z"
   }
 ]
