@@ -20,5 +20,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:07:51.8437865Z"
+  },
+  {
+    "id": "db7501d5019b45ad999b90ad79ec80b1",
+    "name": "Umbreon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "umbreon_pokemon_20261222230820733.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:08:20.7201883Z"
   }
 ]
