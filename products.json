@@ -163,5 +163,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:13:43.7456005Z"
+  },
+  {
+    "id": "650b0915d7df4da88d67e64628bf38d7",
+    "name": "Espeon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "espeon_pokemon_20261222231407064.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:14:07.0437808Z"
   }
 ]
