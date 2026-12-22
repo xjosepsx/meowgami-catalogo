@@ -207,5 +207,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:15:33.3626876Z"
+  },
+  {
+    "id": "17ea4a64e9534756a38424eba701a477",
+    "name": "Susuwatari Ghibli",
+    "category": "figuras",
+    "description": "",
+    "image": "susuwatari_ghibli_20261222231552963.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:15:52.9443232Z"
   }
 ]
