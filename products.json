@@ -42,5 +42,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:08:57.6342341Z"
+  },
+  {
+    "id": "3a9258a4dc854328bab887699893d8ad",
+    "name": "Susuwatari Ghibli",
+    "category": "llaveros",
+    "description": "",
+    "image": "susuwatari_ghibli_20261222230925197.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:09:25.1742370Z"
   }
 ]
