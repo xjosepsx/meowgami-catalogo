@@ -1,0 +1,13 @@
+[
+  {
+    "id": "b4c59efa952641ba8568237b73a4a359",
+    "name": "prueba",
+    "category": "figuras",
+    "description": "prueba",
+    "image": "prueba_20261222181152573.png",
+    "price": 250.00,
+    "stock": 25,
+    "available": true,
+    "updatedAt": "2026-12-22T18:11:52.5571154Z"
+  }
+]
