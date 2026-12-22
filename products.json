@@ -185,5 +185,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:14:24.6096446Z"
+  },
+  {
+    "id": "29dd62eacb49451ea8645202a848b2e0",
+    "name": "Charmander Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "charmander_pokemon_20261222231458301.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:14:58.2833816Z"
   }
 ]
