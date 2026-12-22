@@ -196,5 +196,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:14:58.2833816Z"
+  },
+  {
+    "id": "428d9715eb8c471397c30dbe647126cf",
+    "name": "Calcifer",
+    "category": "llaveros",
+    "description": "Ghibli",
+    "image": "calcifer_20261222231533382.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:15:33.3626876Z"
   }
 ]
