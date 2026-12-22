@@ -152,5 +152,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:13:27.4369832Z"
+  },
+  {
+    "id": "97587d95d121440190eff905c0bd3f7e",
+    "name": "Gato Amarillo",
+    "category": "llaveros",
+    "description": "",
+    "image": "gato_amarillo_20261222231343765.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:13:43.7456005Z"
   }
 ]
