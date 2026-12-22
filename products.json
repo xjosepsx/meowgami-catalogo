@@ -174,5 +174,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:14:07.0437808Z"
+  },
+  {
+    "id": "3f890d61d6bd4efc88aa628f8703ca8e",
+    "name": "Eeve Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "eeve_pokemon_20261222231424637.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:14:24.6096446Z"
   }
 ]
