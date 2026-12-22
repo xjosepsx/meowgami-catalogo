@@ -130,5 +130,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:12:41.9508161Z"
+  },
+  {
+    "id": "eb698dedb9df424d84b4f7e0e2f02d77",
+    "name": "Kitty Sanrio",
+    "category": "llaveros",
+    "description": "",
+    "image": "kitty_sanrio_20261222231307520.jpg",
+    "price": 40,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:13:07.5001333Z"
   }
 ]
