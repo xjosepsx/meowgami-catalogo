@@ -141,5 +141,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:13:07.5001333Z"
+  },
+  {
+    "id": "8f63ad7661f1494ba20d905099b683eb",
+    "name": "Glaceon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "glaceon_pokemon_20261222231327465.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:13:27.4369832Z"
   }
 ]
