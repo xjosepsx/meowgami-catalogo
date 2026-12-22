@@ -9,5 +9,16 @@
     "stock": 25,
     "available": true,
     "updatedAt": "2026-12-22T18:25:17.5848495Z"
+  },
+  {
+    "id": "515e7f6f3bac47aa8d9da1baec648567",
+    "name": "Vaporeon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "vaporeon_pokemon_20261222230751881.jpg",
+    "price": 40,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:07:51.8437865Z"
   }
 ]
