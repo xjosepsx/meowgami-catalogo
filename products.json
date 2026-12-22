@@ -218,5 +218,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:15:52.9443232Z"
+  },
+  {
+    "id": "89370c70aba147d6b46fe52a30df89f2",
+    "name": "Zorro",
+    "category": "llaveros",
+    "description": "",
+    "image": "zorro_20261222231609088.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:16:09.0674755Z"
   }
 ]
