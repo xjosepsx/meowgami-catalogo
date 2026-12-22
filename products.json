@@ -31,5 +31,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:08:20.7201883Z"
+  },
+  {
+    "id": "e994d10554cd4ce3a1c371294534e51b",
+    "name": "Sylveon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "sylveon_pokemon_20261222230857655.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:08:57.6342341Z"
   }
 ]
