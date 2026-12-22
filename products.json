@@ -75,5 +75,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:10:33.7497472Z"
+  },
+  {
+    "id": "7286036f0f4f4a94a997f8ac75b92c80",
+    "name": "Leafeon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "leafeon_pokemon_20261222231103665.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:11:03.6413511Z"
   }
 ]
