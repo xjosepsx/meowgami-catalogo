@@ -7,7 +7,7 @@
     "image": "prueba_20261222181152573.png",
     "price": 250.00,
     "stock": 25,
-    "available": false,
-    "updatedAt": "2026-12-22T18:12:14.3180273Z"
+    "available": true,
+    "updatedAt": "2026-12-22T18:25:17.5848495Z"
   }
 ]
