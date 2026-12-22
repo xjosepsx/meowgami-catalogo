@@ -108,5 +108,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:12:01.2095725Z"
+  },
+  {
+    "id": "3f171294d2e84a7194f7723d2594807f",
+    "name": "Naruto",
+    "category": "llaveros",
+    "description": "",
+    "image": "naruto_20261222231217108.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:12:17.0862189Z"
   }
 ]
