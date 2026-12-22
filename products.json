@@ -86,5 +86,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:11:03.6413511Z"
+  },
+  {
+    "id": "48e206327ef643eaa2948cf178a049ff",
+    "name": "Silvestre Looney Tunes",
+    "category": "llaveros",
+    "description": "",
+    "image": "silvestre_looney_tunes_20261222231135768.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:11:35.7451358Z"
   }
 ]
