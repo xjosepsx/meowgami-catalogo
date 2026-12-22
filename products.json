@@ -53,5 +53,16 @@
     "stock": 5,
     "available": true,
     "updatedAt": "2026-12-22T23:09:25.1742370Z"
+  },
+  {
+    "id": "be85767f23974dfeaa2f0fdfdd639655",
+    "name": "Snoopy Regalo",
+    "category": "llaveros",
+    "description": "",
+    "image": "snoopy_regalo_20261222231007182.jpg",
+    "price": 40.00,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:10:07.1613447Z"
   }
 ]
