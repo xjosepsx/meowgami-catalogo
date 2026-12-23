@@ -51,8 +51,8 @@
     "image": "snoopy_regalo_20261222231007182.jpg",
     "price": 75,
     "stock": 1,
-    "available": false,
-    "updatedAt": "2026-12-22T23:39:21.0367075Z"
+    "available": true,
+    "updatedAt": "2026-12-23T14:33:47.1210459Z"
   },
   {
     "id": "a37d17440ec449cda03648978fb7d36a",
