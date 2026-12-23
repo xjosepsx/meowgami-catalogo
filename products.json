@@ -1,0 +1,233 @@
+[
+  {
+    "id": "515e7f6f3bac47aa8d9da1baec648567",
+    "name": "Vaporeon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "vaporeon_pokemon_20261222230751881.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:07:51.8437865Z"
+  },
+  {
+    "id": "db7501d5019b45ad999b90ad79ec80b1",
+    "name": "Umbreon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "umbreon_pokemon_20261222230820733.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:08:20.7201883Z"
+  },
+  {
+    "id": "e994d10554cd4ce3a1c371294534e51b",
+    "name": "Sylveon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "sylveon_pokemon_20261222230857655.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:08:57.6342341Z"
+  },
+  {
+    "id": "3a9258a4dc854328bab887699893d8ad",
+    "name": "Susuwatari Ghibli",
+    "category": "llaveros",
+    "description": "",
+    "image": "susuwatari_ghibli_20261222230925197.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:09:25.1742370Z"
+  },
+  {
+    "id": "be85767f23974dfeaa2f0fdfdd639655",
+    "name": "Snoopy Regalo",
+    "category": "llaveros",
+    "description": "",
+    "image": "snoopy_regalo_20261222231007182.jpg",
+    "price": 75,
+    "stock": 1,
+    "available": false,
+    "updatedAt": "2026-12-22T23:39:21.0367075Z"
+  },
+  {
+    "id": "a37d17440ec449cda03648978fb7d36a",
+    "name": "Simba Disney",
+    "category": "llaveros",
+    "description": "",
+    "image": "simba_disney_20261222231033768.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:10:33.7497472Z"
+  },
+  {
+    "id": "7286036f0f4f4a94a997f8ac75b92c80",
+    "name": "Leafeon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "leafeon_pokemon_20261222231103665.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:11:03.6413511Z"
+  },
+  {
+    "id": "48e206327ef643eaa2948cf178a049ff",
+    "name": "Silvestre Looney Tunes",
+    "category": "llaveros",
+    "description": "",
+    "image": "silvestre_looney_tunes_20261222231135768.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:11:35.7451358Z"
+  },
+  {
+    "id": "a0603eb4da2444ed87ff7ae1e8e3dc1a",
+    "name": "Psyduck Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "psyduck_pokemon_20261222231201235.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:12:01.2095725Z"
+  },
+  {
+    "id": "3f171294d2e84a7194f7723d2594807f",
+    "name": "Naruto",
+    "category": "llaveros",
+    "description": "",
+    "image": "naruto_20261222231217108.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:12:17.0862189Z"
+  },
+  {
+    "id": "1164309dee414ac1a6d66b1ad7e9adbf",
+    "name": "Jiji Ghibli",
+    "category": "llaveros",
+    "description": "",
+    "image": "jiji_ghibli_20261222231241973.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:12:41.9508161Z"
+  },
+  {
+    "id": "eb698dedb9df424d84b4f7e0e2f02d77",
+    "name": "Kitty Sanrio",
+    "category": "llaveros",
+    "description": "",
+    "image": "kitty_sanrio_20261222231307520.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:13:07.5001333Z"
+  },
+  {
+    "id": "8f63ad7661f1494ba20d905099b683eb",
+    "name": "Glaceon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "glaceon_pokemon_20261222231327465.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:13:27.4369832Z"
+  },
+  {
+    "id": "97587d95d121440190eff905c0bd3f7e",
+    "name": "Gato Amarillo",
+    "category": "llaveros",
+    "description": "",
+    "image": "gato_amarillo_20261222231343765.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:13:43.7456005Z"
+  },
+  {
+    "id": "650b0915d7df4da88d67e64628bf38d7",
+    "name": "Espeon Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "espeon_pokemon_20261222231407064.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:14:07.0437808Z"
+  },
+  {
+    "id": "3f890d61d6bd4efc88aa628f8703ca8e",
+    "name": "Eeve Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "eeve_pokemon_20261222231424637.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:14:24.6096446Z"
+  },
+  {
+    "id": "29dd62eacb49451ea8645202a848b2e0",
+    "name": "Charmander Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "charmander_pokemon_20261222231458301.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:14:58.2833816Z"
+  },
+  {
+    "id": "428d9715eb8c471397c30dbe647126cf",
+    "name": "Calcifer",
+    "category": "llaveros",
+    "description": "Ghibli",
+    "image": "calcifer_20261222231533382.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:15:33.3626876Z"
+  },
+  {
+    "id": "17ea4a64e9534756a38424eba701a477",
+    "name": "Susuwatari Ghibli",
+    "category": "figuras",
+    "description": "",
+    "image": "susuwatari_ghibli_20261222231552963.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:15:52.9443232Z"
+  },
+  {
+    "id": "89370c70aba147d6b46fe52a30df89f2",
+    "name": "Zorro",
+    "category": "llaveros",
+    "description": "",
+    "image": "zorro_20261222231609088.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:16:09.0674755Z"
+  },
+  {
+    "id": "cb06900f6b664abdb108437f696733bb",
+    "name": "Pikachu Pokemon",
+    "category": "llaveros",
+    "description": "",
+    "image": "pikachu_pokemon_20261222231625943.jpg",
+    "price": 75,
+    "stock": 5,
+    "available": true,
+    "updatedAt": "2026-12-22T23:16:25.9227340Z"
+  }
+]
